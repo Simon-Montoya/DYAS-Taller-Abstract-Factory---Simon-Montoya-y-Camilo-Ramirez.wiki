@@ -32,7 +32,7 @@ Se aplicaron modificaciones importantes a la arquitectura original de cada siste
 
 ---
 
-## Proyecto 2: Juego de Nave (GameElementFactory)
+## Proyecto 2: Juego de Nave 
 
 ### Cambios realizados
 - Creación de la interfaz **`GameElementFactory`**, que define la creación de:

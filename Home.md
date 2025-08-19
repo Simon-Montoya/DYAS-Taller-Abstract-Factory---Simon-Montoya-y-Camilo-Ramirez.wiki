@@ -5,7 +5,7 @@ Se aplicaron modificaciones importantes a la arquitectura original de cada siste
 
 ---
 
-## Proyecto 1: Pizzería (PizzaMaker)
+## Proyecto 1: Pizzería 
 
 ### Cambios realizados
 - Creación de la interfaz **`PizzaProcess`**, que concentra los métodos:
